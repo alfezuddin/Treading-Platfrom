@@ -1,0 +1,74 @@
+.summary-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.summary-username h6 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 5px 0 10px 0;
+}
+
+
+.summary-section.card {
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+
+.section-title p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+
+.section-data {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: space-between;
+}
+
+.section-data .first,
+.section-data .second {
+  flex: 1 1 45%;
+  min-width: 200px;
+}
+
+.section-data .first h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.profit {
+  color: green;
+}
+
+.section-data .second p {
+  margin: 5px 0;
+}
+
+.section-data .second span {
+  font-weight: bold;
+}
+
+
+@media (max-width: 600px) {
+  .section-data {
+    flex-direction: column;
+  }
+  .section-data .first,
+  .section-data .second {
+    flex: 1 1 100%;
+  }
+}

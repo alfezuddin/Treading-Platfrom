@@ -1,0 +1,97 @@
+
+.menu-container {
+  width: 250px;
+  background: #fff;
+  padding: 20px 10px;
+  box-sizing: border-box;
+  border-right: 1px solid #ddd;
+  min-height: 100vh;
+}
+
+
+.logo {
+  display: block;
+  width: 50px;
+  margin: 0 auto 20px;
+}
+
+
+.menus ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menus li {
+  margin-bottom: 10px;
+}
+
+.menu {
+  color: #333;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.menu:hover {
+  background-color: #f0f0f0;
+}
+
+.menu.selected {
+  color: #007bff;
+  font-weight: bold;
+  background-color: #e6f0ff;
+}
+
+
+.profile {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.avatar {
+  background-color: #007bff;
+  color: #fff;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.username {
+  font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+  .menu-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+  }
+
+  .menus ul {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .menus li {
+    margin: 0;
+  }
+
+  .profile {
+    display: none; 
+  }
+}
